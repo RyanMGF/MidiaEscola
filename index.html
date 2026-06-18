@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Educacional - Mídia na Escola</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+        <!-- CABEÇALHO PRINCIPAL (Bauhaus) -->
+        <header class="bau-header">
+                <div class="header-inner">
+                        <div style="display:flex;align-items:center;gap:16px">
+                                <div class="bau-logo" aria-hidden="true">
+                                        <span class="shape circle"></span>
+                                        <span class="shape square"></span>
+                                        <span class="shape triangle"></span>
+                                </div>
+                                <div>
+                                        <h1 class="bau-title">Projeto Web Educacional</h1>
+                                        <p class="lead">O celular como ferramenta de transformação na mídia da escola</p>
+                                </div>
+                        </div>
+                        <nav class="bau-nav" aria-label="Principais seções">
+                                <a href="#sobre">Sobre o Projeto</a>
+                                <a href="#como-usar">Como Usar</a>
+                                <a href="#midia" class="primary">Mídia da Escola</a>
+                        </nav>
+                </div>
+        </header>
+
+        <!-- HERO / COLOR BLOCK -->
+        <main class="container">
+            <section class="hero" aria-labelledby="hero-title">
+                <div class="hero-left">
+                    <h2 id="hero-title" class="upper">Transformando celulares em ferramentas criativas</h2>
+                    <p class="lead-hero">Atividades práticas, registros visuais e produção de conteúdo pensada para a sala de aula — tudo com uma linguagem visual forte e geométrica.</p>
+                    <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">
+                        <a href="#como-usar" class="btn red">Comece Agora</a>
+                        <a href="#midia" class="btn yellow">Ver Produções</a>
+                    </div>
+                </div>
+                <aside class="hero-right">
+                    <div class="hero-shapes">
+                        <div class="g-circle" aria-hidden></div>
+                        <div class="g-rot" aria-hidden></div>
+                    </div>
+                </aside>
+            </section>
+        </main>
+
+    <div class="container">
+        
+        <!-- SEÇÃO: SOBRE O PROJETO -->
+        <section id="sobre" class="section-bau" aria-labelledby="sobre-title">
+            <h2 id="sobre-title">O que é o Web Educacional?</h2>
+            <p>A M1 Mídia Educacional é uma startup de tecnologia educacional (EdTech) que transforma smartphones em ferramentas pedagógicas ativas para resolver o desengajamento escolar crônico e impulsionar matrículas em instituições de tempo integral. A relevância do projeto está em sua capacidade de conectar a linguagem do entretenimento juvenil ao debate de temas socioeducativos complexos da realidade local, como a segurança no trânsito e a inclusão de alunos neurodivergentes. Validada através de uma metodologia prática que capacita os estudantes em gestão de mídia e produção audiovisual móvel, a solução gera impacto social escalável e sustentabilidade financeira por meio de um modelo de negócios baseado em infoprodutos e licenciamento B2B e B2G. Dessa forma, o projeto retira o jovem do papel de mero usuário da tecnologia para torná-lo protagonista na criação de soluções para os desafios da sua comunidade.</p>
+            <div class="project-team">
+                <h3>Participantes</h3>
+                <ul>
+                    <li>João Victor de Lima Moura</li>
+                    <li>Emmilly Beatriz de Oliveira Muniz</li>
+                    <li>João Miguel Cordeiro Dantas</li>
+                    <li>Ana Beatriz Souto de Oliveira</li>
+                    <li>Yasmin Negreiros de Farias</li>
+                </ul>
+                <p><strong>Professor participante:</strong> Gustavo.</p>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: COMO O CELULAR AJUDA -->
+        <section id="como-usar" class="section-bau" aria-labelledby="como-title">
+            <h2 id="como-title">Como utilizamos o celular na Escola?</h2>
+            <p>Em vez de proibir, nós transformamos o smartphone em uma ferramenta aliada da educação. Veja como:</p>
+            
+            <div class="grid-beneficios">
+                <div class="card">
+                    <span class="decor" aria-hidden></span>
+                    <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 7h16v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3" stroke="currentColor" stroke-width="2" fill="none"/></svg> <span>Alimentando a Mídia</span></h3>
+                    <p>Os estudantes documentam projetos, entrevistas e ações da escola com o celular, criando conteúdo que conecta a comunidade e valoriza as iniciativas pedagógicas.</p>
+                </div>
+                <div class="card">
+                    <span class="decor" aria-hidden></span>
+                    <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg> <span>Pesquisa Rápida</span></h3>
+                    <p>Com acesso digital, os grupos checam dados, pesquisam temas locais e enriquecem as atividades em sala de aula com fontes atuais e verificadas.</p>
+                </div>
+                <div class="card">
+                    <span class="decor" aria-hidden></span>
+                    <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="12" rx="2" ry="2" stroke="currentColor" stroke-width="2" fill="none"/><polygon points="10,9 16,12 10,15" fill="currentColor"/></svg> <span>Produção de Vídeos</span></h3>
+                    <p>Os alunos criam roteiros, capturam cenas e editam vídeos curtos no próprio celular, tornando a produção audiovisual parte ativa do aprendizado.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: ESPAÇO PARA MÍDIAS E IMAGENS -->
+        <section id="midia" class="section-bau" aria-labelledby="midia-title">
+            <h2 id="midia-title">Nossas Produções e Imagens</h2>
+            <p>Confira abaixo os conteúdos visuais gerados pelos alunos utilizando os próprios celulares para alimentar a mídia da nossa escola.</p>
+            
+            <div class="midia-grid">
+                <!-- Card 1 -->
+                <figure class="midia-card">
+                    <div class="midia-image-container">
+                        <img src="imgs/img1.jpeg" alt="Produção criativa de alunos - Imagem 1" class="midia-image">
+                    </div>
+                    <figcaption class="midia-caption">
+                        <strong>Campanha de Trânsito</strong>
+                        <p>“Desacelere e Viva”</p>
+                    </figcaption>
+                </figure>
+                
+                <!-- Card 2 -->
+                <figure class="midia-card">
+                    <div class="midia-image-container">
+                        <img src="imgs/img2.jpg" alt="Produção criativa de alunos - Imagem 2" class="midia-image">
+                    </div>
+                    <figcaption class="midia-caption">
+                        <strong>Autismo e Inclusão </strong>
+                        <p>“As dores do amor”</p>
+                    </figcaption>
+                </figure>
+                
+                <!-- Card 3 -->
+                <figure class="midia-card">
+                    <div class="midia-image-container">
+                        <img src="imgs/img3.jpeg" alt="Produção criativa de alunos - Imagem 3" class="midia-image">
+                    </div>
+                    <figcaption class="midia-caption">
+                        <strong>Aprendizado e Tecnologia </strong>
+                        <p>“Jogar para Aprender”</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer class="bau-footer">
+        <div class="container">
+          <p>&copy; 2026 - Projeto Web Educacional | ECIT Dr. Elpidio de Almeida</p>
+          <p><small>Desenvolvido pelos alunos para mostrar como a tecnologia pode gerar aprendizagem criativa e impacto social.</small></p>
+        </div>
+    </footer>
+
+</body>
+</html>

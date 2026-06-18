@@ -1,0 +1,136 @@
+/* Bauhaus Design System - styles.css */
+:root{
+  --background: #F0F0F0;
+  --foreground: #121212;
+  --primary-red: #D02020;
+  --primary-blue: #1040C0;
+  --primary-yellow: #F0C020;
+  --border: #121212;
+  --muted: #E0E0E0;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --max-w: 1120px;
+}
+
+/* Reset / Base */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:var(--background);
+  color:var(--foreground);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+
+.container{
+  max-width:var(--max-w);
+  margin:0 auto;
+  padding:24px 18px;
+}
+
+/* Typography scaling for Bauhaus display */
+h1.bau-title{
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:-0.03em;
+  margin:0;
+  line-height:0.95;
+  font-size:clamp(2.25rem, 4.5vw, 4.5rem);
+}
+p.lead{font-weight:500; font-size:1.125rem}
+
+/* Header + Logo */
+.bau-header{
+  background:linear-gradient(90deg, var(--background) 0%, var(--background) 100%);
+  padding:28px 0 12px 0;
+  border-bottom:4px solid var(--border);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:var(--max-w);margin:0 auto;padding:0 18px}
+.bau-logo{display:flex;align-items:center;gap:10px}
+.bau-logo .shape{width:36px;height:36px;border:4px solid var(--border);display:inline-block}
+.bau-logo .circle{border-radius:9999px;background:var(--primary-red)}
+.bau-logo .square{background:var(--primary-blue)}
+.bau-logo .triangle{width:0;height:0;border-left:18px solid transparent;border-right:18px solid transparent;border-bottom:36px solid var(--primary-yellow);background:transparent;border:none}
+
+/* Nav */
+.bau-nav{display:flex;gap:18px}
+.bau-nav a{display:inline-block;padding:10px 12px;text-decoration:none;text-transform:uppercase;font-weight:700;letter-spacing:0.06em;color:var(--foreground);border:2px solid var(--border);background:white}
+.bau-nav a.primary{background:var(--primary-red);color:white}
+
+/* Hero / Color block */
+.hero{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:20px;
+  align-items:center;
+  margin-top:18px;
+}
+@media(min-width:900px){
+  .hero{grid-template-columns:1fr 480px}
+}
+.hero-left{padding:28px;border:4px solid var(--border);background:white;box-shadow:8px 8px 0 0 var(--border)}
+.hero-right{background:var(--primary-blue);color:white;padding:28px;border:4px solid var(--border);position:relative;overflow:visible}
+
+/* Geometric composition in hero-right */
+.hero-shapes{position:absolute;inset:12px;pointer-events:none}
+.hero-shapes .g-circle{position:absolute;width:120px;height:120px;border-radius:9999px;background:var(--primary-yellow);opacity:0.18;right:-30px;top:-30px}
+.hero-shapes .g-rot{position:absolute;width:140px;height:140px;background:var(--primary-red);transform:rotate(45deg);left:-50px;bottom:-40px;opacity:0.12}
+
+/* Cards (benefits) */
+.grid-beneficios{display:grid;grid-template-columns:1fr;gap:16px;margin-top:16px}
+@media(min-width:700px){.grid-beneficios{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:white;padding:18px;border:4px solid var(--border);box-shadow:6px 6px 0 0 var(--border);position:relative;overflow:visible
+}
+.card .decor{position:absolute;width:24px;height:24px;right:12px;top:12px;border-radius:50%}
+.card:nth-child(1) .decor{background:var(--primary-red)}
+.card:nth-child(2) .decor{background:var(--primary-blue)}
+.card:nth-child(3) .decor{background:var(--primary-yellow)}
+
+/* Media grid */
+.midia-grid{display:grid;grid-template-columns:1fr;gap:20px;margin-top:20px}
+@media(min-width:800px){.midia-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* Media cards with images and captions */
+.midia-card{margin:0;padding:0;border:4px solid var(--border);background:white;box-shadow:6px 6px 0 0 var(--border);overflow:hidden}
+.midia-image-container{width:100%;overflow:hidden;background:var(--muted);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
+.midia-image{width:100%;height:100%;object-fit:cover;display:block}
+.midia-caption{padding:16px;margin:0;border-top:2px solid var(--border)}
+.midia-caption strong{display:block;font-size:1.125rem;margin-bottom:8px;color:var(--foreground)}
+.midia-caption p{margin:0;font-size:0.95rem;line-height:1.4;color:var(--foreground)}
+
+/* Footer */
+footer.bau-footer{background:var(--foreground);color:white;padding:28px;border-top:4px solid var(--border);margin-top:28px}
+
+/* Utilities */
+.btn{display:inline-block;padding:10px 16px;text-transform:uppercase;font-weight:700;border:4px solid var(--border);box-shadow:4px 4px 0 0 var(--border);cursor:pointer}
+.btn.red{background:var(--primary-red);color:white}
+.btn.yellow{background:var(--primary-yellow);color:var(--foreground)}
+
+/* Section base for Bauhaus */
+.section-bau{background:white;padding:20px;margin-top:20px;border:4px solid var(--border);box-shadow:6px 6px 0 0 var(--border)}
+.section-bau h2{margin-top:0;text-transform:uppercase;font-weight:900;letter-spacing:-0.02em}
+.section-bau h3{margin:0 0 8px 0;font-weight:700;text-transform:none;display:flex;align-items:center;gap:10px}
+
+/* Icon helpers */
+.icon{width:22px;height:22px;flex:0 0 22px;display:inline-block}
+
+/* Image / media treatments */
+.midia-grid img{width:100%;height:auto;filter:grayscale(100%);transition:filter 200ms ease, transform 200ms ease}
+.midia-grid img:hover{filter:grayscale(0%);transform:scale(1.02)}
+
+/* Screen-reader only */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Small helpers */
+.upper{ text-transform:uppercase }
+.lead-hero{font-size:1.05rem}
+
+/* Accessibility focus */
+:focus{outline:3px solid var(--primary-blue);outline-offset:2px}
